@@ -2,7 +2,7 @@
 
 # Recommendation
 
-Environments typically represent high level business processes and copies of infrastructure that deployments progress through. Environments  used by one project may indicate an antipattern.
+Environments typically represent high level business processes and copies of infrastructure that deployments progress through. Environments  used by one project may indicate an antipattern, as this can lead to unnecessarily specific environments being created, which in turn can be difficult to manage.
 
 # Remediation
 
