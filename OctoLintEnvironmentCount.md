@@ -1,4 +1,4 @@
-`OctoLintEnvironmentCount` returns a warning if there are more than 20 environments in a space.
+`OctoLintEnvironmentCount` returns a warning if there are more than 10 environments in a space.
 
 # Recommendation
 
