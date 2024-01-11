@@ -4,9 +4,13 @@
 
 Project level environments are only able to be referenced by the project deployment process, runbooks, or other variables. Unused variables can clutter the project settings and make it harder to manage.
 
-# Remediation
+# Warning
 
 `octolint` can only detect if variables are not referenced by the deployment process or by other variables. There are edge cases `octolint` can not detect, for example if an output variable from a step references the project variable, or if an external package includes files that have variable substitution applied to them.
+
+Always use a two step process to delete variables that may be unused that involves renaming the variable, testing deployments or runbooks over time to verify the variable is not used, and then finally removing it.
+
+# Remediation
 
 To clean up unused variables, first rename the variables with a common prefix like `[UNUSED]`. For example, if `octolint` reported the variable `ConnectionString` was unused, you would rename it to `[UNUSED] ConnectionString`.
 
