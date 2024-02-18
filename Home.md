@@ -19,3 +19,6 @@ Here you will find documentation on the checks performed by octolint, as well as
 * [[OctoLintUnusedTargets]]
 * [[OctoRecLifecycleRetention]]
 * [[OctoLintProjectDefaultStepNames]]
+* [[OctoLintInsecureFeedsTargets]]
+* [[OctoLintInsecureK8sTargets]]
+* [[OctoLintInsecureWebhookUrls]]
