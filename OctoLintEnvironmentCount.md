@@ -13,5 +13,5 @@ Too many environments may indicate that environments are being used to model con
 Consider using tenants to represent concepts such as customers, users, or regions.
 
 # Further Reading
-* [Octopus Best Practices](https://octopus.com/docs/getting-started/best-practices/environments-and-deployment-targets-and-roles)
+* [Octopus Best Practices](https://octopus.com/docs/getting-started/best-practices/environments-and-deployment-targets-and-roles#environments)
 
