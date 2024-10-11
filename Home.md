@@ -1,6 +1,6 @@
 Welcome to the octolint wiki!
 
-Here you will find documentation on the checks performed by octolint, as well as suggested remeditaion steps.
+Here you will find documentation on the checks performed by octolint, as well as suggested remediation steps.
 
 * [[OctoLintEnvironmentCount]]
 * [[OctoLintDefaultProjectGroupChildCount]]
