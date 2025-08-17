@@ -11,6 +11,7 @@ Here you will find documentation on the checks performed by octolint, as well as
 * [[OctoLintInsecureK8sTargets]]
 * [[OctoLintInsecureFeedsTargets]]
 * [[OctoLintInsecureWebhookUrls]]
+* [[OctoLintSha1CertificatesCheck]]
 
 ## Organization Checks
 
