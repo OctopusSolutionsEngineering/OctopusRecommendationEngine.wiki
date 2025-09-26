@@ -1,0 +1,21 @@
+Base URL: https://octolint-h9d4d3bjatbxd6gr.a02.azurefd.net
+
+## Run Check
+
+POST /api/octolint
+
+### Headers 
+
+* X-Octopus-ApiKey - Octopus API Key (use this or X-Octopus-AccessToken)
+* X-Octopus-AccessToken - Octopus Access Token (use this or X-Octopus-ApiKey)
+* X-Octopus-Url - Octopus URL
+* X_REDIRECTION_REDIRECTIONS - Redirections to be used by https://github.com/OctopusSolutionsEngineering/AzureFunctionRouter
+
+### Example Body
+
+```json
+{
+  "space": "Spaces-282",
+  "onlyTests": "OctoLintUnusedVariables"
+}
+```
