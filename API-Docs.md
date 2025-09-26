@@ -12,6 +12,10 @@ POST /api/octolint
 * X_REDIRECTION_REDIRECTIONS - Redirections to be used by https://github.com/OctopusSolutionsEngineering/AzureFunctionRouter
 * X_REDIRECTION_API_KEY - User redirector API key. Must be supplied for the rules in `X_REDIRECTION_REDIRECTIONS` to be used.
 
+### Example Headers
+
+* X_REDIRECTION_REDIRECTIONS: `[{"host":"myinstance.octopus.app", "redirection": "myinstance.ngrok.app"}]`
+
 ### Example Body
 
 ```json
