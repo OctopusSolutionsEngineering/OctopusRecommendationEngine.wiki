@@ -24,3 +24,10 @@ POST /api/octolint
   "onlyTests": "OctoLintUnusedVariables"
 }
 ```
+
+### Example Response
+
+```
+The following variables may be unused (note there are edge cases that may use these variables that can't be detected, so double check these before deleting them): 
+CloudFormation - Lambda Simple: APIKey
+```
