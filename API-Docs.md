@@ -10,6 +10,7 @@ POST /api/octolint
 * X-Octopus-AccessToken - Octopus Access Token (use this or X-Octopus-ApiKey)
 * X-Octopus-Url - Octopus URL
 * X_REDIRECTION_REDIRECTIONS - Redirections to be used by https://github.com/OctopusSolutionsEngineering/AzureFunctionRouter
+* X_REDIRECTION_API_KEY - User redirector API key. Must be supplied for the rules in `X_REDIRECTION_REDIRECTIONS` to be used.
 
 ### Example Body
 
